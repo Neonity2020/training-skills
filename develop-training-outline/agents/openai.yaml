@@ -1,0 +1,4 @@
+interface:
+  display_name: "培训大纲共创"
+  short_description: "通过结构化访谈，共创目标明确、活动可执行、评估可验证的培训大纲"
+  default_prompt: "Use $develop-training-outline to interactively turn my training idea into a practical, aligned outline."
